@@ -13,8 +13,23 @@
 </head>
 
 <body>
+    
     <!-- video element -->
     <video id="webcam" autoplay playsinline muted width="640" height="480"></video>
+
+    <!-- Testing -->
+    <div class="vision-status">
+        <p>
+            Detected gesture:
+            <span id="gesture-result">Waiting...</span>
+        </p>
+
+        <p>
+            Confidence:
+            <span id="confidence-result">--</span>
+        </p>
+    </div>
+    <!--  -->
 
     <!-- Main container for the game -->
     <main class="game-shell">

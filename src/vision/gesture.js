@@ -33,7 +33,12 @@ export function recognizeGesture(recognizer, video, timestamp){
     );
 
     // Extract the first recognized gesture 
-    const prediction = result.gesture[0]?.[0];
+    const prediction = result.gestures[0]?.[0];
 
-    return prediction?.categoryName ?? null;
+    return {
+        gesture: prediction?.categoryName ?? null,
+        confidence: prediction?.score ?? null
+    }
+
+    // return prediction?.categoryName ?? null;
 }
