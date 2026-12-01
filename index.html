@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#ffffff">
+
+    <title>T-Rex Runner</title>
+
+    <link rel="stylesheet" href="/src/game/style.css">
+    <script type="module" src="/src/main.js"></script>
+</head>
+
+<body>
+    <!-- video element -->
+    <video id="webcam" autoplay playsinline muted width="640" height="480"></video>
+
+    <!-- Main container for the game -->
+    <main class="game-shell">
+
+        <!-- Hidden heading for accessibility -->
+        <h1 class="visually-hidden">T-Rex Runner</h1>
+
+        <!-- Game area containing the canvas and the controls -->
+        <div class="game-frame">
+
+            <!-- Canvas where the dino game is rendered -->
+            <canvas id="game" width="600" height="150" role="img"
+                aria-label="T-Rex Runner. Press Space or Up Arrow to jump and Down Arrow to duck."></canvas>
+
+            <!-- Instruction displayed before starting the game -->
+            <p id="instructions" class="instructions">Press Space to play</p>
+
+            <!-- Restart button to restart the game -->
+            <button id="restart" class="restart" type="button" aria-label="Restart game">
+                Play again
+            </button>
+
+        </div>
+
+        <!-- Display the keyboard controls -->
+        <p class="controls">Space / &uarr; jump <span aria-hidden="true">&middot;</span> &darr; duck <span
+                aria-hidden="true">&middot;</span> Enter restart</p>
+
+        <!-- Hidden button used to announce game status to screen readers -->
+        <p id="game-status" class="visually-hidden" aria-live="polite"></p>
+
+    </main>
+
+</body>
+
+</html>
