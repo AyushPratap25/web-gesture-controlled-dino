@@ -4,7 +4,7 @@ Control a browser-based T-Rex runner with hand gestures using your webcam. The p
 
 ## Preview
 
-![Application interface preview](docs\images\application-preview.png)
+![Application interface preview](docs/images/application-preview.png)
 
 *This capture shows the application layout. The webcam feed was unavailable when the screenshot was taken; allow camera access when running the project to see the live feed and gesture results.*
 
