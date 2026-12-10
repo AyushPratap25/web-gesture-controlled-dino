@@ -7,7 +7,7 @@ export function attachGestureController(game){
     function handleGesture(gesture){
 
         // Closed fist: press and hold jump 
-        if (gesture == "Closed_Fist"){
+        if (gesture === "Closed_Fist"){
             
             if (!jumpPressed) {
                 game.jump();
@@ -19,8 +19,8 @@ export function attachGestureController(game){
                 game.endJump();
                 jumpPressed = false;
             }
-        }
-    }
+        } // state based input handling 
+    } 
 
     return {
         handleGesture

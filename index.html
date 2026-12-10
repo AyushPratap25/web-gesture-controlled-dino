@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en">
 
@@ -8,28 +9,34 @@
 
     <title>T-Rex Runner</title>
 
-    <link rel="stylesheet" href="/src/game/style.css">
     <script type="module" src="/src/main.js"></script>
 </head>
 
 <body>
-    
-    <!-- video element -->
-    <video id="webcam" autoplay playsinline muted width="640" height="480"></video>
 
-    <!-- Testing -->
+    <!-- Webcam preview -->
+    <video
+        id="webcam"
+        class="vision-video"
+        autoplay
+        playsinline
+        muted>
+    </video>
+
+    <!-- Gesture prediction display -->
     <div class="vision-status">
-        <p>
-            Detected gesture:
+
+        <p class="vision-status-row">
+            <span class="vision-label">Detected gesture:</span>
             <span id="gesture-result">Waiting...</span>
         </p>
 
-        <p>
-            Confidence:
+        <p class="vision-status-row">
+            <span class="vision-label">Confidence:</span>
             <span id="confidence-result">--</span>
         </p>
+
     </div>
-    <!--  -->
 
     <!-- Main container for the game -->
     <main class="game-shell">

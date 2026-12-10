@@ -1,8 +1,12 @@
+import "./game/style.css";
+import "./styles/app.css";
+
+
 import { DinoGame } from "./game/game.js";
 import { attachKeyboardInput } from "./game/input.js";
 
 import { startVision } from "./vision/vision.js";
-import { attachGestureController } from "./controller.js";
+import { attachGestureController } from "./gestureController.js";
 
 import "./game/style.css";
 
