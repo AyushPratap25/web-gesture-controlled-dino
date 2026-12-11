@@ -14,7 +14,7 @@ export async function createGestureRecognizer() {
     // Create the gesture recognizer 
     const recognizer = await GestureRecognizer.createFromOptions(vision, {
         baseOptions: {
-            modelAssetPath: "/models/gesture_recognizer.task",
+            modelAssetPath: `${import.meta.env.BASE_URL}models/gesture_recognizer.task`,
             delegate: "GPU",
         },
         runningMode: "VIDEO",
