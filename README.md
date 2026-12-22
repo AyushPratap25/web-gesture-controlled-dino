@@ -4,7 +4,7 @@ Control a browser-based T-Rex runner with hand gestures using your webcam. The p
 
 ## Live Demo
 
-[**Launch Web Application**](https://ayushpratap25.github.io/web-gesture-controlled-dino/)
+[**Launch Web Application ↗**](https://ayushpratap25.github.io/web-gesture-controlled-dino/)
 
 
 ## Preview
