@@ -61,3 +61,19 @@ video {
     color: green;
 }
 
+/* Instruction img css */
+.gesture-controls {
+    position: fixed;
+    left: 1%;
+    top: 30%;
+    transform: translateY(-50%);
+    width: 160px;
+}
+
+@media (max-width: 900px) {
+    .gesture-controls {
+        position: static;
+        transform: none;
+        width: 120px;
+    }
+}
