@@ -2,6 +2,11 @@
 
 Control a browser-based T-Rex runner with hand gestures using your webcam. The project uses **MediaPipe Gesture Recognizer** to detect a closed fist and trigger the Dino's jump.
 
+## Live Demo
+
+[**Launch Web Application**](YOUR_DEPLOYMENT_URL)
+
+
 ## Preview
 
 ![Application interface preview](docs/images/application-preview.png)
